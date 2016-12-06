@@ -1,6 +1,6 @@
-                                                       SAD 
+                                                       # SAD 
 
-Tools and Technologies used 
+## Tools and Technologies used for App
 
 * HTML and CSS
 * JavaScript(Front end scripting language)
