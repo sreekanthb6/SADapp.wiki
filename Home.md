@@ -1,4 +1,4 @@
-                                                     # SAD
+# SAD
 
 ## Tools and Technologies used for App
 
