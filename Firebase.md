@@ -1,6 +1,6 @@
 ## Starting a Project with Firebase
 
-* Register your Gmail with Firebase,so that you a new account with firebase
+* Register your Gmail with Firebase,so that you get new account with firebase
 * Create a New Project on the console 
 * We have three options that Firebase is made to build an App namely IOS, Andriod and Web app
 * Select the one you need to start
